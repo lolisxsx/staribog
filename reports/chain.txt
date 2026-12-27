@@ -1,0 +1,5 @@
+certs/server.crt: OK
+Chain:
+depth=0: CN = localhost (untrusted)
+depth=1: CN = Study Intermediate CA (untrusted)
+depth=2: CN = Study Root CA

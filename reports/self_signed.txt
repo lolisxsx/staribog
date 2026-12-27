@@ -1,0 +1,10 @@
+subject=CN = localhost
+issuer=CN = localhost
+notBefore=Dec 26 18:24:32 2026 GMT
+notAfter=Dec 26 18:24:32 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:localhost, IP Address:127.0.0.1
+serial=19561B4E7107FE3E6E5509A3326A3D204CAF4F11
+sha256 Fingerprint=F3:5A:34:7E:87:03:DD:05:75:6E:97:09:0C:FE:CF:E4:A0:52:CC:84:81:AA:32:E0:75:15:18:D3:93:CC:5D:06
+        Signature Algorithm: sha256WithRSAEncryption
+                Public-Key: (2048 bit)

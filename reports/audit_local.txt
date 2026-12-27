@@ -1,0 +1,10 @@
+Сайт:      localhost:8443
+Протокол:  TLSv1.3, TLS_AES_256_GCM_SHA384
+Subject:   commonName=localhost
+Issuer:    commonName=Study Intermediate CA
+Действует: Dec 26 18:24:33 2026 GMT - Dec 26 18:24:33 2027 GMT (осталось 364 дн.)
+SAN:       localhost, 127.0.0.1
+Цепочка и имя проверены
+
+--- без доверия к нашему корню ---
+localhost: сертификат НЕ прошёл проверку: unable to get local issuer certificate

@@ -1,0 +1,34 @@
+CONNECTED(00000003)
+---
+Certificate chain
+ 0 s:CN = localhost
+   i:CN = Study Intermediate CA
+   a:PKEY: rsaEncryption, 2048 (bit); sigalg: RSA-SHA256
+   v:NotBefore: Dec 26 18:24:33 2026 GMT; NotAfter: Dec 26 18:24:33 2027 GMT
+ 1 s:CN = Study Intermediate CA
+   i:CN = Study Root CA
+   a:PKEY: rsaEncryption, 3072 (bit); sigalg: RSA-SHA256
+   v:NotBefore: Dec 26 18:24:33 2026 GMT; NotAfter: Dec 25 18:24:33 2031 GMT
+---
+Server certificate
+subject=CN = localhost
+issuer=CN = Study Intermediate CA
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: RSA-PSS
+Server Temp Key: X25519, 253 bits
+---
+SSL handshake has read 2640 bytes and written 391 bytes
+Verification: OK
+Verified peername: localhost
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Server public key is 2048 bit
+Secure Renegotiation IS NOT supported
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 0 (ok)
+---
